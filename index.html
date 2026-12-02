@@ -3,135 +3,162 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Small Scale Business Importers and Exporters Association (SSBIEA) — supporting, connecting and representing small-scale traders.">
+  <meta name="description" content="Small Scale Business Importers and Exporters Association (SSBIEA) — representing and empowering small-scale traders across Malawi.">
   <meta name="theme-color" content="#075b91">
   <title>SSBIEA | Small Scale Business Importers and Exporters Association</title>
   <link rel="stylesheet" href="styles.css">
+  <style>
+    .intro-grid,.welcome-grid,.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:38px;align-items:start}
+    .mission-card,.welcome-card,.vision-card{background:#fff;border:1px solid #e2eaf0;border-radius:7px;padding:28px;box-shadow:0 8px 25px #183e5608}
+    .mission-card{border-left:5px solid var(--green)}
+    .mission-card h3,.welcome-card h3,.vision-card h3{font:700 19px Manrope,sans-serif;color:#163c56;margin:0 0 10px}
+    .mission-card p,.welcome-card p,.vision-card p,.history-copy p{font-size:14px;color:var(--muted)}
+    .welcome-card{background:#f3f7fa;border:0}
+    .welcome-sign{font-weight:800;color:var(--blue);font-size:12px;letter-spacing:.5px}
+    .news-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+    .news-card{background:#fff;border:1px solid #e2eaf0;border-radius:7px;padding:25px;box-shadow:0 8px 25px #183e5608}
+    .news-card .news-tag{font-size:10px;font-weight:800;letter-spacing:1.5px;color:#6d9d18;text-transform:uppercase}
+    .news-card h3{font:700 18px Manrope,sans-serif;color:#163c56;margin:9px 0}
+    .news-card p{font-size:13px;color:var(--muted);margin:0}
+    .objectives-list{padding-left:22px;color:var(--muted);font-size:14px}
+    .objectives-list li{padding:7px 0 7px 5px}
+    .leadership-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:30px}
+    .leader-card{background:#fff;border:1px solid #e2eaf0;border-radius:7px;padding:20px 14px;text-align:center;box-shadow:0 8px 25px #183e5608}
+    .leader-photo{width:86px;height:86px;border-radius:50%;margin:0 auto 13px;border:3px solid #e5f1f7;background:linear-gradient(145deg,#eaf3f8,#d7e6ee);display:flex;align-items:center;justify-content:center;color:#075b91;font:800 20px Manrope,sans-serif;overflow:hidden}
+    .leader-photo img{width:100%;height:100%;object-fit:cover}
+    .leader-card h3{font:700 14px Manrope,sans-serif;color:#163c56;margin:0 0 4px}
+    .leader-card p{font-size:11px;color:var(--muted);margin:0}
+    .leader-group-title{font:800 20px Manrope,sans-serif;color:#12334a;margin:35px 0 10px}
+    .governance-note{font-size:13px;color:var(--muted);max-width:780px}
+    .join-banner{background:linear-gradient(110deg,#06324f,#075b91);color:#fff;border-radius:7px;padding:36px;display:flex;justify-content:space-between;align-items:center;gap:24px;margin-top:38px}
+    .join-banner h3{font:800 25px Manrope,sans-serif;margin:0 0 7px}
+    .join-banner p{margin:0;color:#d1e2ed;font-size:13px}
+    @media(max-width:850px){.leadership-grid{grid-template-columns:repeat(3,1fr)}}
+    @media(max-width:680px){.intro-grid,.welcome-grid,.about-grid{grid-template-columns:1fr;gap:20px}.news-grid{grid-template-columns:1fr}.leadership-grid{grid-template-columns:repeat(2,1fr);gap:12px}.leader-card{padding:17px 9px}.leader-photo{width:74px;height:74px}.join-banner{align-items:flex-start;flex-direction:column;padding:27px}}
+  </style>
 </head>
 <body>
-  <div class="topbar">
-    <div class="container topbar-inner">
-      <span>Small Scale Business Importers and Exporters Association</span>
-      <span class="topbar-note">Supporting trade. Strengthening businesses.</span>
-    </div>
-  </div>
-  <header class="site-header">
-    <div class="container nav-wrap">
-      <a class="brand" href="#home" aria-label="SSBIEA home">
-        <img src="assets/ssieam-logo.png" alt="Small Scale Business Importers and Exporters Association logo">
-        <span class="brand-name">SSBIEA<small>Malawi</small></span>
-      </a>
-      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
-      <nav class="main-nav" aria-label="Main navigation">
-        <a href="#home">Home</a>
-        <a href="#about">About Us</a>
-        <a href="#membership">Membership</a>
-        <a href="#advocacy">Advocacy</a>
-        <a href="#updates">Updates</a>
-        <a href="#contact" class="nav-cta">Contact Us</a>
-      </nav>
-    </div>
-  </header>
+  <div class="topbar"><div class="container topbar-inner">
+    <span>Small Scale Business Importers and Exporters Association</span>
+    <span class="topbar-note">Supporting trade. Strengthening businesses.</span>
+  </div></div>
+  <header class="site-header"><div class="container nav-wrap">
+    <a class="brand" href="#home" aria-label="SSBIEA home">
+      <img src="assets/ssieam-logo.png" alt="Small Scale Business Importers and Exporters Association logo">
+      <span class="brand-name">SSBIEA<small>Malawi</small></span>
+    </a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#home">Home</a><a href="#about">About Us</a><a href="#leadership">Leadership</a>
+      <a href="#membership">Membership</a><a href="#updates">Updates</a><a href="#contact" class="nav-cta">Contact Us</a>
+    </nav>
+  </div></header>
   <main>
     <section class="hero" id="home">
-      <div class="hero-shape"></div>
-      <div class="container hero-content">
+      <div class="hero-shape"></div><div class="container hero-content">
         <p class="eyebrow">A stronger voice for small-scale trade</p>
-        <h1>Connecting businesses.<br><span>Championing trade.</span></h1>
-        <p class="hero-copy">The Small Scale Business Importers and Exporters Association (SSBIEA) brings traders together to promote a more supportive, informed and connected trading environment.</p>
-        <div class="hero-actions">
-          <a class="btn btn-green" href="#membership">Explore Membership</a>
-          <a class="btn btn-outline" href="#about">Learn About SSBIEA</a>
-        </div>
-        <p class="draft-note">Website preview — association information is provisional and will be updated with approved details.</p>
-      </div>
-      <div class="hero-accent" aria-hidden="true"></div>
+        <h1>Welcome to Small Scale Business <span>Importers &amp; Exporters Association</span></h1>
+        <p class="hero-copy">We are a registered association bringing together small-scale importers and exporters from across Malawi. Our goal is simple: to create a good, fair and conducive business environment where Malawian traders can grow, compete and succeed.</p>
+        <p class="hero-copy">We speak with one voice for small traders — on trade policy, forex, customs, markets, and the challenges we face every day.</p>
+        <div class="hero-actions"><a class="btn btn-green" href="#membership">Become a Member</a><a class="btn btn-outline" href="#about">Learn About Us</a></div>
+      </div><div class="hero-accent" aria-hidden="true"></div>
     </section>
-    <section class="trust-strip">
-      <div class="container trust-items">
-        <div><strong>UNITY</strong><span>Working together</span></div>
-        <div><strong>ADVOCACY</strong><span>Representing trader interests</span></div>
-        <div><strong>OPPORTUNITY</strong><span>Supporting business growth</span></div>
+    <section class="trust-strip"><div class="container trust-items">
+      <div><strong>UNITY</strong><span>Working together</span></div><div><strong>ADVOCACY</strong><span>Representing trader interests</span></div><div><strong>OPPORTUNITY</strong><span>Supporting business growth</span></div>
+    </div></section>
+
+    <section class="section"><div class="container">
+      <div class="intro-grid">
+        <div><p class="eyebrow">Our purpose</p><h2>Standing together for Malawi's small-scale traders.</h2>
+          <p class="section-copy">Our Association exists to ensure that small-scale importers and exporters are heard, represented and supported as they contribute to Malawi's economy.</p></div>
+        <div class="mission-card"><h3>Our Mission</h3><p>To protect, promote and advance the interests of small-scale importers and exporters in Malawi through advocacy, dialogue, and empowerment.</p></div>
       </div>
-    </section>
-    <section class="section" id="about">
-      <div class="container two-col">
-        <div>
-          <p class="eyebrow">Who we are</p>
-          <h2>Building a stronger trading community in Malawi.</h2>
+      <div class="welcome-grid" style="margin-top:48px">
+        <div class="welcome-card"><p class="eyebrow">A message from our leadership</p><h3>Chairman's Welcome Message</h3>
+          <p>Welcome to our Association. Small-scale traders are the backbone of Malawi's economy.</p>
+          <p>Many of us started with very little, but through hard work we feed our families, employ others and keep this country moving. Our Association exists to ensure that your voice is heard — in government offices, in banks, and in the market. Together, we are stronger. I invite you to join us, participate, and let us build a better business environment for all Malawians.</p>
+          <p class="welcome-sign">Robert Nachamba<br>Chairman, Small Scale Business Importers &amp; Exporters Association</p>
         </div>
-        <div class="section-copy">
-          <p>SSBIEA is presented here as a platform for bringing small scale business importers and exporters together, sharing relevant information and raising issues that affect their businesses.</p>
-          <p>This introductory description is provisional. The association's constitution, approved mission, vision, objectives and history will replace this draft when the official documents are available.</p>
-          <a class="text-link" href="#contact">Get in touch <span>→</span></a>
-        </div>
+        <div class="vision-card"><p class="eyebrow">Our vision</p><h3>A fair and thriving trading environment</h3><p>A Malawi where small-scale importers and exporters thrive, grow, and compete fairly.</p>
+          <a class="text-link" href="#about">Discover our history and objectives <span>→</span></a></div>
       </div>
-    </section>
-    <section class="section section-soft" id="membership">
-      <div class="container">
-        <div class="section-heading">
-          <p class="eyebrow">Become part of the association</p>
-          <h2>Stronger together.</h2>
-          <p>Connect with fellow traders and take part in a collective voice for small scale business importers and exporters.</p>
-        </div>
-        <div class="feature-grid">
-          <article class="feature-card"><div class="feature-icon">01</div><h3>Connect</h3><p>Build relationships with other small scale business importers and exporters.</p></article>
-          <article class="feature-card"><div class="feature-icon">02</div><h3>Stay informed</h3><p>Access association announcements and relevant trade updates as they become available.</p></article>
-          <article class="feature-card"><div class="feature-icon">03</div><h3>Be represented</h3><p>Contribute to discussions on issues affecting the small-scale trading community.</p></article>
-        </div>
-        <div class="center-action"><a class="btn btn-blue" href="#contact">Enquire About Membership</a></div>
+    </div></section>
+
+    <section class="section section-soft" id="updates"><div class="container">
+      <div class="section-heading"><p class="eyebrow">What's happening</p><h2>Latest Announcements &amp; News</h2><p>Updates on the Association's engagements and opportunities for members.</p></div>
+      <div class="news-grid">
+        <article class="news-card"><span class="news-tag">Stakeholder Engagement</span><h3>Meeting Request to Ministry of Trade</h3><p>We have formally requested a meeting to discuss foreign investors engaging in retail trade.</p></article>
+        <article class="news-card"><span class="news-tag">Forex Update</span><h3>Access to Foreign Exchange</h3><p>We continue to engage the Ministry of Finance &amp; the Reserve Bank of Malawi on the gap between official and market forex rates.</p></article>
+        <article class="news-card"><span class="news-tag">Membership</span><h3>Membership Drive</h3><p>Registration is now open for new members across all districts.</p></article>
       </div>
-    </section>
-    <section class="section" id="advocacy">
-      <div class="container advocacy-panel">
-        <div>
-          <p class="eyebrow">Trade and advocacy</p>
-          <h2>A collective voice on the issues that affect business.</h2>
-          <p>Small-scale traders can face practical challenges in importing, exporting and accessing the resources needed to operate. This section will share the association's approved advocacy priorities, engagements and updates.</p>
+    </div></section>
+
+    <section class="section" id="about"><div class="container">
+      <div class="section-heading"><p class="eyebrow">Get to know us</p><h2>About the Association</h2><p>United by a shared commitment to a better business environment for small-scale traders in Malawi.</p></div>
+      <div class="about-grid">
+        <div class="history-copy"><h3>History and Background</h3>
+          <p>The Small Scale Business Importers &amp; Exporters Association was formed by Malawian small-scale traders who faced similar challenges — high cost of doing business, scarcity of forex, unfair competition, and lack of representation.</p>
+          <p>From a small group of traders in Lilongwe and Blantyre, we have grown into a national association with members across Malawi, united by one belief: dialogue and unity can change the business environment.</p>
         </div>
-        <div class="advocacy-list">
-          <div><span>01</span> Trade facilitation and border processes</div>
-          <div><span>02</span> Access to foreign exchange for legitimate business needs</div>
-          <div><span>03</span> Information sharing and stakeholder engagement</div>
-          <small>Topics shown are proposed website themes, not a formal statement of adopted policy.</small>
-        </div>
+        <div class="vision-card"><h3>Our Vision</h3><p>A Malawi where small-scale importers and exporters thrive, grow, and compete fairly.</p>
+          <h3 style="margin-top:24px">Our Mission</h3><p>To advocate for a fair, transparent and supportive business environment for small-scale traders through engagement, information, and collective action.</p></div>
       </div>
-    </section>
-    <section class="section section-soft" id="updates">
-      <div class="container">
-        <div class="section-heading">
-          <p class="eyebrow">What's happening</p>
-          <h2>News &amp; announcements</h2>
-          <p>Updates from the association will appear here.</p>
-        </div>
-        <div class="updates-placeholder">
-          <div class="update-date"><strong>NEWS</strong><span>Coming soon</span></div>
-          <div><h3>Association updates will be published here</h3><p>Meeting notices, announcements, trade information and stakeholder engagement updates can be added through future website updates.</p></div>
-        </div>
+      <div style="margin-top:42px"><h3 class="leader-group-title">Our Objectives</h3>
+        <ol class="objectives-list">
+          <li>To advocate for fair trade policies and regulations that protect Malawian traders.</li>
+          <li>To engage the government, Reserve Bank of Malawi, Malawi Revenue Authority, Bankers Association of Malawi and other stakeholders on behalf of members.</li>
+          <li>To promote access to affordable forex and finance for small traders.</li>
+          <li>To provide members with business information, training and market linkages.</li>
+          <li>To promote unity, discipline and professionalism among traders.</li>
+          <li>To encourage dialogue over conflict in resolving business disputes.</li>
+        </ol>
       </div>
-    </section>
-    <section class="contact-section" id="contact">
-      <div class="container contact-grid">
-        <div>
-          <p class="eyebrow eyebrow-light">Contact SSBIEA</p>
-          <h2>Let's strengthen Malawi's trading community.</h2>
-          <p>For membership enquiries, partnership opportunities or general questions, use the temporary contact details below. They must be replaced before the website is published.</p>
-        </div>
-        <div class="contact-card">
-          <div><span>EMAIL</span><a href="mailto:info@example.com">info@example.com</a></div>
-          <div><span>PHONE</span><a href="tel:+265000000000">+265 000 000 000</a></div>
-          <div><span>LOCATION</span><p>Malawi — office address to be confirmed</p></div>
-          <p class="placeholder-warning">Temporary placeholder details — replace before launch.</p>
-        </div>
+      <div class="join-banner" id="membership"><div><h3>BECOME A MEMBER TODAY</h3><p>Join hundreds of traders across Malawi. Get representation, information, and a stronger voice.</p></div><a class="btn btn-green" href="#contact">Enquire About Membership</a></div>
+    </div></section>
+
+    <section class="section section-soft" id="leadership"><div class="container">
+      <div class="section-heading"><p class="eyebrow">Leadership and governance</p><h2>Meet Our Leadership</h2><p>Our Association is led by an elected Executive Committee, supported by our National Advisors. We believe in transparency, accountability and service to members.</p></div>
+      <h3 class="leader-group-title">Executive Committee</h3>
+      <div class="leadership-grid">
+        <article class="leader-card"><div class="leader-photo" aria-label="Chairman photo placeholder">RN</div><h3>Robert Nachamba</h3><p>Chairman</p></article>
+        <article class="leader-card"><div class="leader-photo" aria-label="Vice Chairman photo placeholder">RK</div><h3>Richard Kamlanje</h3><p>Vice Chairman</p></article>
+        <article class="leader-card"><div class="leader-photo" aria-label="Secretary General photo placeholder">FM</div><h3>Frank Zizwan Mhango</h3><p>Secretary General</p></article>
+        <article class="leader-card"><div class="leader-photo" aria-label="Vice Secretary photo placeholder">AD</div><h3>Aisha Suleman Daud</h3><p>Vice Secretary</p></article>
+        <article class="leader-card"><div class="leader-photo" aria-label="Treasurer photo placeholder">CD</div><h3>Catherine Dickson</h3><p>Treasurer</p></article>
+        <article class="leader-card"><div class="leader-photo" aria-label="Executive member photo placeholder">JC</div><h3>Joseph Chimpen</h3><p>Executive Member</p></article>
+        <article class="leader-card"><div class="leader-photo" aria-label="Executive member photo placeholder">SS</div><h3>Square Siyad</h3><p>Executive Member</p></article>
+        <article class="leader-card"><div class="leader-photo" aria-label="Executive member photo placeholder">MK</div><h3>Mercy Kaponda</h3><p>Executive Member</p></article>
+        <article class="leader-card"><div class="leader-photo" aria-label="Executive member photo placeholder">YC</div><h3>Yollam Chilenje</h3><p>Executive Member</p></article>
+        <article class="leader-card"><div class="leader-photo" aria-label="Executive member photo placeholder">K</div><h3>Kasim</h3><p>Executive Member</p></article>
+        <article class="leader-card"><div class="leader-photo" aria-label="Executive member photo placeholder">CR</div><h3>Chisomo Rodgers</h3><p>Executive Member</p></article>
+        <article class="leader-card"><div class="leader-photo" aria-label="Executive member photo placeholder">HK</div><h3>Harriet Kanyenda</h3><p>Executive Member</p></article>
+        <article class="leader-card"><div class="leader-photo" aria-label="Executive member photo placeholder">HT</div><h3>Harry Tholo</h3><p>Executive Member</p></article>
+        <article class="leader-card"><div class="leader-photo" aria-label="Executive member photo placeholder">L</div><h3>Lilian</h3><p>Executive Member</p></article>
+        <article class="leader-card"><div class="leader-photo" aria-label="Executive member photo placeholder">YL</div><h3>Yamikani Lodzani</h3><p>Executive Member</p></article>
+        <article class="leader-card"><div class="leader-photo" aria-label="Executive member photo placeholder">A</div><h3>Abu</h3><p>Executive Member</p></article>
+        <article class="leader-card"><div class="leader-photo" aria-label="Executive member photo placeholder">PM</div><h3>Posepose Mlaka</h3><p>Executive Member</p></article>
+        <article class="leader-card"><div class="leader-photo" aria-label="Executive member photo placeholder">GM</div><h3>Gladys Misomali</h3><p>Executive Member</p></article>
+        <article class="leader-card"><div class="leader-photo" aria-label="Executive member photo placeholder">A</div><h3>Asato</h3><p>Executive Member</p></article>
       </div>
-    </section>
+      <p class="governance-note">Photo spaces are temporary placeholders. Official leadership photographs will be added when supplied and confirmed.</p>
+    </div></section>
+
+    <section class="section" id="advocacy"><div class="container advocacy-panel">
+      <div><p class="eyebrow">Trade and advocacy</p><h2>A collective voice on the issues that affect business.</h2>
+        <p>We speak on trade policy, foreign exchange, customs, markets and the challenges faced by small-scale traders.</p></div>
+      <div class="advocacy-list"><div><span>01</span> Fair trade policies and regulations</div><div><span>02</span> Access to affordable foreign exchange and finance</div><div><span>03</span> Dialogue with government and key stakeholders</div></div>
+    </div></section>
+
+    <section class="contact-section" id="contact"><div class="container contact-grid">
+      <div><p class="eyebrow eyebrow-light">Contact SSBIEA</p><h2>Let's strengthen Malawi's trading community.</h2>
+        <p>Contact details will be updated when the Association provides its official telephone number, email and office address.</p></div>
+      <div class="contact-card"><div><span>EMAIL</span><p>Official email to be provided</p></div><div><span>PHONE</span><p>Official contact number to be provided</p></div><div><span>LOCATION</span><p>Malawi</p></div></div>
+    </div></section>
   </main>
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <div><strong>SSBIEA</strong><p>Small Scale Business Importers and Exporters Association</p></div>
-      <p>© <span id="year"></span> SSBIEA. All rights reserved.</p>
-    </div>
-  </footer>
+  <footer class="site-footer"><div class="container footer-inner">
+    <div><strong>SSBIEA</strong><p>Small Scale Business Importers and Exporters Association</p></div>
+    <p>© <span id="year"></span> SSBIEA. All rights reserved.</p>
+  </div></footer>
   <script src="script.js"></script>
 </body>
 </html>
