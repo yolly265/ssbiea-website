@@ -13,26 +13,16 @@
 @media(max-width:850px){.main-nav{gap:15px;font-size:12px}.brand img{width:75px}.brand-name{font-size:18px}.two-col{gap:40px}.advocacy-panel{gap:30px;padding:40px}.contact-grid{gap:35px}}
 @media(max-width:680px){.container{width:min(100% - 34px,1160px)}.topbar-inner{font-size:10px}.topbar-note{display:none}.nav-wrap{height:76px}.brand img{width:70px;height:52px}.menu-toggle{display:block}.main-nav{display:none;position:absolute;top:76px;left:0;right:0;background:#fff;padding:15px 22px 22px;box-shadow:0 12px 18px #0b36501a;flex-direction:column;align-items:stretch;gap:0}.main-nav.open{display:flex}.main-nav a{padding:12px 5px;border-bottom:1px solid #edf1f4}.main-nav .nav-cta{margin-top:10px;text-align:center}.hero{min-height:540px}.hero-content{padding-top:65px;padding-bottom:55px}.hero h1{font-size:44px;letter-spacing:-1.8px}.hero-copy{font-size:15px}.trust-items{grid-template-columns:1fr;gap:14px;padding:20px 0}.trust-items div,.trust-items div:first-child{border:0;padding:0}.section{padding:68px 0}.two-col,.advocacy-panel,.contact-grid{grid-template-columns:1fr;gap:25px}.feature-grid{grid-template-columns:1fr}.feature-card{padding:25px}.advocacy-panel{padding:30px 24px}.updates-placeholder{padding:20px;gap:15px}.update-date{min-width:78px}.contact-section{padding:65px 0}.footer-inner{align-items:flex-start;flex-direction:column;gap:12px}}
 
-/* Achievements gallery and temporary executive portrait imagery */
-.achievements-section{background:#fff}
-.achievement-intro{color:var(--muted);font-size:14px}
-.achievement-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
-.achievement-card{overflow:hidden;background:#fff;border:1px solid #e2eaf0;border-radius:8px;box-shadow:0 8px 25px #183e5608}
-.achievement-image{display:block;position:relative;width:100%;height:235px;padding:0;border:0;background:#e8f0f5;cursor:zoom-in;overflow:hidden}
-.achievement-image img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .3s}
-.achievement-image:hover img{transform:scale(1.035)}
-.image-hint{position:absolute;right:12px;bottom:12px;padding:6px 10px;border-radius:3px;background:#052e4bdd;color:#fff;font-size:11px;font-weight:700}
-.achievement-copy{padding:20px 22px 22px}
-.achievement-tag{font-size:10px;text-transform:uppercase;letter-spacing:1.3px;color:#6d9d18;font-weight:800}
-.achievement-copy h3{font:700 18px Manrope,sans-serif;color:#163c56;margin:7px 0}
-.achievement-copy p{font-size:13px;color:var(--muted);margin:0 0 12px}
-.achievement-copy small{font-size:11px;color:#788b98;font-weight:700}
-.placeholder-disclaimer{margin:22px auto 0;max-width:900px;padding:13px 16px;border-left:4px solid var(--green);background:#f3f7fa;color:#536978;font-size:12px}
-.leader-photo{position:relative}
-.leader-photo img{width:100%;height:100%;object-fit:cover;display:block}
-.photo-lightbox{width:min(900px,calc(100% - 30px));max-width:none;padding:18px;border:0;border-radius:8px;background:#fff;box-shadow:0 20px 70px #001a2a55}
-.photo-lightbox::backdrop{background:#061c2dcc}
-.photo-lightbox img{display:block;width:100%;max-height:72vh;object-fit:contain;background:#edf2f5}
-.photo-lightbox p{font-size:12px;color:var(--muted);margin:10px 42px 0 0}
-.lightbox-close{position:absolute;right:12px;top:8px;border:0;border-radius:50%;width:34px;height:34px;background:#073b60;color:#fff;font-size:25px;line-height:1;cursor:pointer}
-@media(max-width:680px){.achievement-grid{grid-template-columns:1fr}.achievement-image{height:210px}.achievement-copy{padding:18px}}
+/* Online membership application */
+.online-application{margin-top:26px;scroll-margin-top:110px}
+.membership-form{margin-top:20px}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.membership-form label{display:flex;flex-direction:column;gap:6px;font-size:12px;font-weight:700;color:#29475b}
+.membership-form input:not([type=checkbox]),.membership-form select,.membership-form textarea{width:100%;border:1px solid #d6e1e8;border-radius:4px;padding:12px;font:14px 'DM Sans',Arial,sans-serif;color:var(--ink);background:#fff}
+.membership-form input:focus,.membership-form select:focus,.membership-form textarea:focus{outline:2px solid #8acb1855;border-color:var(--blue)}
+.form-full{grid-column:1/-1}
+.membership-form .form-check{flex-direction:row;align-items:flex-start;font-weight:500}
+.form-check input{margin-top:4px;flex:0 0 auto}
+.membership-form button{border:0;cursor:pointer;margin-top:20px}
+.form-small{font-size:11px;color:var(--muted);margin:12px 0 0}
+@media(max-width:680px){.form-grid{grid-template-columns:1fr}.form-full{grid-column:auto}}

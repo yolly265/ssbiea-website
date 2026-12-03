@@ -12,22 +12,3 @@ if (toggle && nav) {
   }));
 }
 document.getElementById('year').textContent = new Date().getFullYear();
-
-// Achievement photo lightbox
-const photoDialog = document.getElementById('photo-lightbox');
-if (photoDialog) {
-  const dialogImage = photoDialog.querySelector('img');
-  const dialogCaption = photoDialog.querySelector('p');
-  document.querySelectorAll('[data-lightbox]').forEach(button => {
-    button.addEventListener('click', () => {
-      dialogImage.src = button.querySelector('img').src;
-      dialogImage.alt = button.querySelector('img').alt;
-      dialogCaption.textContent = button.dataset.caption || '';
-      photoDialog.showModal();
-    });
-  });
-  photoDialog.querySelector('.lightbox-close').addEventListener('click', () => photoDialog.close());
-  photoDialog.addEventListener('click', event => {
-    if (event.target === photoDialog) photoDialog.close();
-  });
-}
