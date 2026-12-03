@@ -48,14 +48,6 @@
     .membership-cta h3{font:800 23px Manrope,sans-serif;margin:0 0 7px}
     .membership-cta p{font-size:13px;color:#d1e2ed;margin:0}
     .membership-note{font-size:12px;color:var(--muted);margin-top:18px}
-
-    .membership-form{background:#fff;border:1px solid #e2eaf0;border-radius:8px;padding:24px;margin-top:22px;box-shadow:0 8px 25px #183e5608}
-    .membership-form label.membership-card{display:flex;flex-direction:column;gap:9px;font-size:13px;font-weight:700;color:#163c56}
-    .membership-form input:not([type=checkbox]),.membership-form select,.membership-form textarea{width:100%;box-sizing:border-box;padding:12px;border:1px solid #cbd8e1;border-radius:5px;font:inherit;font-weight:400;color:#163c56;background:#fff}
-    .membership-form input:focus,.membership-form select:focus,.membership-form textarea:focus{outline:2px solid #8abf35;outline-offset:1px}
-    .membership-consent{display:flex;gap:10px;align-items:flex-start;font-size:13px;color:var(--muted);margin:20px 0}
-    .membership-consent input{margin-top:3px}
-    .membership-form button{border:0;cursor:pointer}
     @media(max-width:680px){.membership-grid{grid-template-columns:1fr}.membership-wide{grid-column:auto}.membership-cta{align-items:flex-start;flex-direction:column;padding:25px}}
     @media(max-width:680px){.intro-grid,.welcome-grid,.about-grid{grid-template-columns:1fr;gap:20px}.news-grid{grid-template-columns:1fr}.leadership-grid{grid-template-columns:repeat(2,1fr);gap:12px}.leader-card{padding:17px 9px}.leader-photo{width:74px;height:74px}.join-banner{align-items:flex-start;flex-direction:column;padding:27px}}
   </style>
@@ -173,28 +165,27 @@
             </article>
             <article class="membership-card"><h3>Application Requirements</h3>
               <ul><li>Accurate personal and business information</li><li>Valid National ID details</li><li>Business name and type of trading activity</li><li>Business registration details, where applicable</li><li>Contact details and district of operation</li></ul>
-              <p>Please do not email copies of sensitive identity documents through this form. The Association will advise applicants if secure document verification is required.</p>
+              <p>Please do not send copies of sensitive identity documents through this form. The Association will advise if secure verification is required.</p>
             </article>
             <article class="membership-card"><h3>Benefits of Membership</h3>
               <ul><li>Representation and collective advocacy on issues affecting small traders</li><li>Updates on trade, customs, forex and relevant policy developments</li><li>Opportunities to participate in stakeholder engagements and consultations</li><li>Access to business information, learning and training opportunities</li><li>Networking and market-linkage opportunities with fellow traders</li></ul>
             </article>
-            <article class="membership-card"><h3>Membership Fees</h3>
+            <article class="membership-card"><h3>Approved Membership Fees</h3>
               <p><strong>One-time registration fee: K50,000</strong></p>
               <p><strong>Annual membership fee: K30,000</strong></p>
               <p><strong>Total initial payment: K80,000</strong></p>
               <p>Annual renewal after the first year: <strong>K30,000</strong>.</p>
-              <p>Submitting an application does not mean membership has been approved. Applicants will receive payment and next-step instructions after review.</p>
+              <p>Payment is requested only after the application has been reviewed and approved.</p>
             </article>
-            <article class="membership-card membership-wide"><h3>How the Application Works</h3>
-              <ol><li>Complete and submit the online application below.</li><li>The Association's authorised representatives review the details.</li><li>The Association contacts you about the outcome and any further verification needed.</li><li>After approval, you receive instructions for payment and membership registration.</li></ol>
+            <article class="membership-card membership-wide"><h3>Application Process</h3>
+              <ol><li>Complete and submit the online application below.</li><li>The Association reviews the information provided.</li><li>The Association contacts you about the outcome and any further verification required.</li><li>After approval, you receive instructions for payment and membership registration.</li></ol>
             </article>
           </div>
-
           <div class="membership-cta" id="membership-application">
-            <div><h3>ONLINE MEMBERSHIP APPLICATION</h3><p>Complete the form below to apply. Your application will be sent to the Association for review.</p></div>
+            <div><h3>APPLY FOR MEMBERSHIP ONLINE</h3><p>Complete the application form below. Your details will be sent to the Association for review.</p></div>
+            <a class="btn btn-green" href="#membership-form">Apply Online</a>
           </div>
-
-          <form class="membership-form" action="https://formsubmit.co/yollam.chilenje@gmail.com" method="POST">
+          <form class="membership-form" id="membership-form" action="https://formsubmit.co/yollam.chilenje@gmail.com" method="POST">
             <input type="hidden" name="_subject" value="New SSBIEA Membership Application">
             <input type="hidden" name="_next" value="https://yolly265.github.io/ssbiea-website/">
             <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
@@ -221,16 +212,10 @@
                 <input type="text" name="District" required>
               </label>
               <label class="membership-card">Region *
-                <select name="Region" required>
-                  <option value="">Select region</option>
-                  <option>Central</option><option>Northern</option><option>Southern</option>
-                </select>
+                <select name="Region" required><option value="">Select region</option><option>Central</option><option>Northern</option><option>Southern</option></select>
               </label>
               <label class="membership-card">Trading activity *
-                <select name="Trading activity" required>
-                  <option value="">Select one</option>
-                  <option>Importer</option><option>Exporter</option><option>Both importer and exporter</option><option>Related trading activity</option>
-                </select>
+                <select name="Trading activity" required><option value="">Select one</option><option>Importer</option><option>Exporter</option><option>Both importer and exporter</option><option>Related trading activity</option></select>
               </label>
               <label class="membership-card">Business registration number (if applicable)
                 <input type="text" name="Business registration number">
@@ -241,7 +226,7 @@
             </div>
             <label class="membership-consent"><input type="checkbox" name="Applicant declaration" value="I confirm the information supplied is accurate and agree that the Association may contact me about this application." required> I confirm that the information supplied is accurate and agree that the Association may contact me about this application. *</label>
             <button class="btn btn-green" type="submit">Submit Membership Application</button>
-            <p class="membership-note">Your application is not an approval of membership. The Association will review it and contact you. By submitting, you consent to the use of these details for membership application processing. Please do not include passwords, bank details or copies of identity documents.</p>
+            <p class="membership-note">Submitting this form is an application only, not confirmation of membership. The Association will review your application and contact you. Please do not include passwords, bank details or copies of identity documents.</p>
           </form>
         </div>
       </section>
