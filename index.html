@@ -48,6 +48,14 @@
     .membership-cta h3{font:800 23px Manrope,sans-serif;margin:0 0 7px}
     .membership-cta p{font-size:13px;color:#d1e2ed;margin:0}
     .membership-note{font-size:12px;color:var(--muted);margin-top:18px}
+
+    .membership-form{background:#fff;border:1px solid #e2eaf0;border-radius:8px;padding:24px;margin-top:22px;box-shadow:0 8px 25px #183e5608}
+    .membership-form label.membership-card{display:flex;flex-direction:column;gap:9px;font-size:13px;font-weight:700;color:#163c56}
+    .membership-form input:not([type=checkbox]),.membership-form select,.membership-form textarea{width:100%;box-sizing:border-box;padding:12px;border:1px solid #cbd8e1;border-radius:5px;font:inherit;font-weight:400;color:#163c56;background:#fff}
+    .membership-form input:focus,.membership-form select:focus,.membership-form textarea:focus{outline:2px solid #8abf35;outline-offset:1px}
+    .membership-consent{display:flex;gap:10px;align-items:flex-start;font-size:13px;color:var(--muted);margin:20px 0}
+    .membership-consent input{margin-top:3px}
+    .membership-form button{border:0;cursor:pointer}
     @media(max-width:680px){.membership-grid{grid-template-columns:1fr}.membership-wide{grid-column:auto}.membership-cta{align-items:flex-start;flex-direction:column;padding:25px}}
     @media(max-width:680px){.intro-grid,.welcome-grid,.about-grid{grid-template-columns:1fr;gap:20px}.news-grid{grid-template-columns:1fr}.leadership-grid{grid-template-columns:repeat(2,1fr);gap:12px}.leader-card{padding:17px 9px}.leader-photo{width:74px;height:74px}.join-banner{align-items:flex-start;flex-direction:column;padding:27px}}
   </style>
@@ -65,7 +73,7 @@
     <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
     <nav class="main-nav" aria-label="Main navigation">
       <a href="#home">Home</a><a href="#about">About Us</a><a href="#leadership">Leadership</a>
-      <a href="#membership">Membership</a><a href="#updates">Updates</a><a href="#contact" class="nav-cta">Contact Us</a>
+      <a href="#membership">Membership</a><a href="#achievements">Achievements</a><a href="#updates">Updates</a><a href="#contact" class="nav-cta">Contact Us</a>
     </nav>
   </div></header>
   <main>
@@ -108,6 +116,29 @@
       </div>
     </div></section>
 
+    <section class="section achievements-section" id="achievements"><div class="container">
+      <div class="section-heading"><p class="eyebrow">Progress in action</p><h2>Achievements &amp; Milestones</h2><p class="achievement-intro">Turning collective efforts into progress. This gallery will document the Association's meetings, engagements and milestones as verified photographs and details are received.</p></div>
+      <div class="achievement-grid">
+        <article class="achievement-card">
+          <button class="achievement-image" type="button" data-lightbox="assets/achievements/meeting-01.jpg" data-caption="Stakeholder Engagement Meeting — illustrative placeholder photograph. Date and venue to be confirmed."><img src="assets/achievements/meeting-01.jpg" alt="Illustrative photograph of a business meeting" loading="lazy"><span class="image-hint">View photo</span></button>
+          <div class="achievement-copy"><span class="achievement-tag">Stakeholder engagement</span><h3>Dialogue with Key Stakeholders</h3><p>Placeholder story: A space to record the purpose of the meeting, the stakeholders engaged and the issues discussed.</p><small>Date &amp; venue: To be confirmed</small></div>
+        </article>
+        <article class="achievement-card">
+          <button class="achievement-image" type="button" data-lightbox="assets/achievements/meeting-02.jpg" data-caption="Trade and Policy Dialogue — illustrative placeholder photograph. Date and venue to be confirmed."><img src="assets/achievements/meeting-02.jpg" alt="Illustrative photograph of a conference discussion" loading="lazy"><span class="image-hint">View photo</span></button>
+          <div class="achievement-copy"><span class="achievement-tag">Trade policy</span><h3>Trade Policy Discussions</h3><p>Placeholder story: A summary of representations made on trade procedures, customs, forex access or other member concerns.</p><small>Date &amp; venue: To be confirmed</small></div>
+        </article>
+        <article class="achievement-card">
+          <button class="achievement-image" type="button" data-lightbox="assets/achievements/meeting-03.jpg" data-caption="Association Members' Meeting — illustrative placeholder photograph. Date and venue to be confirmed."><img src="assets/achievements/meeting-03.jpg" alt="Illustrative photograph of colleagues meeting" loading="lazy"><span class="image-hint">View photo</span></button>
+          <div class="achievement-copy"><span class="achievement-tag">Member participation</span><h3>Members' Consultative Meeting</h3><p>Placeholder story: Record the matters raised by members, resolutions reached and agreed follow-up actions.</p><small>Date &amp; venue: To be confirmed</small></div>
+        </article>
+        <article class="achievement-card">
+          <button class="achievement-image" type="button" data-lightbox="assets/achievements/meeting-04.jpg" data-caption="Partnership and Collaboration — illustrative placeholder photograph. Date and venue to be confirmed."><img src="assets/achievements/meeting-04.jpg" alt="Illustrative photograph of a group gathering" loading="lazy"><span class="image-hint">View photo</span></button>
+          <div class="achievement-copy"><span class="achievement-tag">Partnerships</span><h3>Partnership &amp; Collaboration</h3><p>Placeholder story: Highlight collaborations, institutional visits and opportunities pursued on behalf of small-scale traders.</p><small>Date &amp; venue: To be confirmed</small></div>
+        </article>
+      </div>
+      <p class="placeholder-disclaimer">Please note: The photographs and descriptions above are illustrative placeholders only. They do not represent confirmed SSIEAM events or achievements. They will be replaced with actual event photographs and verified details.</p>
+    </div></section>
+
     <section class="section" id="about"><div class="container">
       <div class="section-heading"><p class="eyebrow">Get to know us</p><h2>About the Association</h2><p>United by a shared commitment to a better business environment for small-scale traders in Malawi.</p></div>
       <div class="about-grid">
@@ -131,66 +162,87 @@
       <section class="membership-section" id="membership">
         <div class="container">
           <div class="section-heading">
-            <span class="proposal-label">Membership now open</span>
             <p class="eyebrow">Membership</p>
             <h2>Become Part of a Stronger Trading Community</h2>
             <p>Join small-scale importers and exporters working together for fairer opportunities, stronger representation and business growth across Malawi.</p>
           </div>
           <div class="membership-grid">
             <article class="membership-card"><h3>Who Can Become a Member?</h3>
-              <p>Proposed eligibility is open to individuals and businesses actively engaged in, or preparing to engage in, small-scale importing, exporting and related trading activities in Malawi.</p>
+              <p>Membership is open to individuals and businesses engaged in small-scale importing, exporting and related trading activities in Malawi.</p>
               <ul><li>Individual traders and sole proprietors</li><li>Owners or representatives of partnerships and registered businesses</li><li>Small-scale importers and exporters operating in any district of Malawi</li><li>Applicants willing to respect the Association's constitution, rules and code of conduct</li></ul>
             </article>
-            <article class="membership-card"><h3>Membership Requirements</h3>
-              <ul><li>Completed Association membership application form</li><li>Valid National ID or other accepted identification</li><li>Business name and type of trading activity</li><li>Business registration, trading licence or other relevant business document, where applicable</li><li>Contact details and district of operation</li><li>Payment of the approved membership fees after application approval</li></ul>
+            <article class="membership-card"><h3>Application Requirements</h3>
+              <ul><li>Accurate personal and business information</li><li>Valid National ID details</li><li>Business name and type of trading activity</li><li>Business registration details, where applicable</li><li>Contact details and district of operation</li></ul>
+              <p>Please do not email copies of sensitive identity documents through this form. The Association will advise applicants if secure document verification is required.</p>
             </article>
             <article class="membership-card"><h3>Benefits of Membership</h3>
-              <ul><li>Representation and collective advocacy on issues affecting small traders</li><li>Updates on trade, customs, forex and relevant policy developments</li><li>Opportunities to participate in stakeholder engagements and consultations</li><li>Access to business information, learning and training opportunities</li><li>Networking and market-linkage opportunities with fellow traders</li><li>A stronger collective voice when raising concerns with relevant institutions</li></ul>
+              <ul><li>Representation and collective advocacy on issues affecting small traders</li><li>Updates on trade, customs, forex and relevant policy developments</li><li>Opportunities to participate in stakeholder engagements and consultations</li><li>Access to business information, learning and training opportunities</li><li>Networking and market-linkage opportunities with fellow traders</li></ul>
             </article>
-            <article class="membership-card"><h3>Rights and Responsibilities</h3>
-              <p><strong>Proposed member rights:</strong> Attend Association meetings, receive member communications, participate in activities and, subject to the constitution and membership standing, vote or stand for elected positions.</p>
-              <p><strong>Proposed responsibilities:</strong> Provide accurate information, pay approved dues on time, uphold the Association's constitution and code of conduct, treat other members professionally and support the Association's lawful objectives.</p>
+            <article class="membership-card"><h3>Membership Fees</h3>
+              <p><strong>One-time registration fee: K50,000</strong></p>
+              <p><strong>Annual membership fee: K30,000</strong></p>
+              <p><strong>Total initial payment: K80,000</strong></p>
+              <p>Annual renewal after the first year: <strong>K30,000</strong>.</p>
+              <p>Submitting an application does not mean membership has been approved. Applicants will receive payment and next-step instructions after review.</p>
             </article>
-            <article class="membership-card membership-wide"><h3>Application Process</h3>
-              <ol><li>Complete and submit the online application form below.</li><li>The Association reviews your details and may contact you for supporting documents.</li><li>You will be notified whether your application has been approved.</li><li>After approval, pay the applicable fees and receive membership confirmation.</li></ol>
-            </article>
-            <article class="membership-card membership-wide"><h3>Approved Membership Fees</h3>
-              <ul><li><strong>One-time registration fee: K50,000</strong></li><li><strong>Annual membership fee: K30,000</strong></li><li><strong>Total payable by a new member: K80,000</strong></li><li><strong>Annual renewal: K30,000</strong></li></ul><p>Fees are payable only after an application has been approved by the Association.</p>
+            <article class="membership-card membership-wide"><h3>How the Application Works</h3>
+              <ol><li>Complete and submit the online application below.</li><li>The Association's authorised representatives review the details.</li><li>The Association contacts you about the outcome and any further verification needed.</li><li>After approval, you receive instructions for payment and membership registration.</li></ol>
             </article>
           </div>
+
           <div class="membership-cta" id="membership-application">
-            <div><h3>BECOME A MEMBER TODAY</h3><p>Join traders across Malawi and help build a fairer, stronger business environment.</p></div>
-            <a class="btn btn-green" href="#online-application">Apply Online Now</a>
+            <div><h3>ONLINE MEMBERSHIP APPLICATION</h3><p>Complete the form below to apply. Your application will be sent to the Association for review.</p></div>
           </div>
-          <p class="membership-note">All applications are subject to review and approval by the Association. Submitting an application does not automatically confer membership or create a payment obligation.</p>
-          <div class="membership-card membership-wide online-application" id="online-application">
-            <h3>Online Membership Application</h3>
-            <p>Complete all required fields. Your application will be sent to the Association for review.</p>
-            <form class="membership-form" action="https://formsubmit.co/yollam.chilenje@gmail.com" method="POST">
-              <input type="hidden" name="_subject" value="New SSIEAM Membership Application">
-              <input type="hidden" name="_template" value="table">
-              <input type="hidden" name="_captcha" value="true">
-              <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
-              <div class="form-grid">
-                <label>Full name *<input type="text" name="Full name" required autocomplete="name"></label>
-                <label>National ID number *<input type="text" name="National ID number" required></label>
-                <label>Phone number *<input type="tel" name="Phone number" required autocomplete="tel"></label>
-                <label>Email address<input type="email" name="email" autocomplete="email"></label>
-                <label>Business name *<input type="text" name="Business name" required></label>
-                <label>Business type / products traded *<input type="text" name="Business type or products" required></label>
-                <label>District *<input type="text" name="District" required></label>
-                <label>Region *<select name="Region" required><option value="">Select region</option><option>Central</option><option>Northern</option><option>Southern</option></select></label>
-                <label>Membership category *<select name="Membership category" required><option value="">Select category</option><option>Individual trader</option><option>Business / company representative</option></select></label>
-                <label>Trading activity *<select name="Trading activity" required><option value="">Select activity</option><option>Importer</option><option>Exporter</option><option>Both importer and exporter</option><option>Related trading business</option></select></label>
-                <label class="form-full">Business location / trading area *<input type="text" name="Business location" required></label>
-                <label class="form-full">Business registration or licence details (if applicable)<input type="text" name="Business registration details"></label>
-                <label class="form-full">Briefly describe your business and why you wish to join *<textarea name="Business description and reason for joining" rows="4" required></textarea></label>
-                <label class="form-full form-check"><input type="checkbox" name="Declaration" value="I confirm the information is accurate and agree to abide by the Association constitution and rules" required> I confirm that the information provided is accurate and agree to abide by the Association's constitution and rules.</label>
-              </div>
-              <button class="btn btn-blue" type="submit">Submit Membership Application</button>
-              <p class="form-small">Please do not send payment with this application. If supporting documents are required, the Association will contact you. Your information will be used to assess your membership application.</p>
-            </form>
-          </div>
+
+          <form class="membership-form" action="https://formsubmit.co/yollam.chilenje@gmail.com" method="POST">
+            <input type="hidden" name="_subject" value="New SSBIEA Membership Application">
+            <input type="hidden" name="_next" value="https://yolly265.github.io/ssbiea-website/">
+            <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+            <div class="membership-grid">
+              <label class="membership-card">Full name *
+                <input type="text" name="Full name" required autocomplete="name">
+              </label>
+              <label class="membership-card">National ID number *
+                <input type="text" name="National ID number" required>
+              </label>
+              <label class="membership-card">Phone number *
+                <input type="tel" name="Phone number" required autocomplete="tel">
+              </label>
+              <label class="membership-card">Email address
+                <input type="email" name="Email address" autocomplete="email">
+              </label>
+              <label class="membership-card">Business name *
+                <input type="text" name="Business name" required>
+              </label>
+              <label class="membership-card">Business type / main trading activity *
+                <input type="text" name="Business type" required placeholder="e.g. general merchandise, auto spares">
+              </label>
+              <label class="membership-card">District *
+                <input type="text" name="District" required>
+              </label>
+              <label class="membership-card">Region *
+                <select name="Region" required>
+                  <option value="">Select region</option>
+                  <option>Central</option><option>Northern</option><option>Southern</option>
+                </select>
+              </label>
+              <label class="membership-card">Trading activity *
+                <select name="Trading activity" required>
+                  <option value="">Select one</option>
+                  <option>Importer</option><option>Exporter</option><option>Both importer and exporter</option><option>Related trading activity</option>
+                </select>
+              </label>
+              <label class="membership-card">Business registration number (if applicable)
+                <input type="text" name="Business registration number">
+              </label>
+              <label class="membership-card membership-wide">Additional information (optional)
+                <textarea name="Additional information" rows="4" placeholder="Tell us briefly about your business or any relevant information."></textarea>
+              </label>
+            </div>
+            <label class="membership-consent"><input type="checkbox" name="Applicant declaration" value="I confirm the information supplied is accurate and agree that the Association may contact me about this application." required> I confirm that the information supplied is accurate and agree that the Association may contact me about this application. *</label>
+            <button class="btn btn-green" type="submit">Submit Membership Application</button>
+            <p class="membership-note">Your application is not an approval of membership. The Association will review it and contact you. By submitting, you consent to the use of these details for membership application processing. Please do not include passwords, bank details or copies of identity documents.</p>
+          </form>
         </div>
       </section>
     </div></section>
@@ -199,27 +251,27 @@
       <div class="section-heading"><p class="eyebrow">Leadership and governance</p><h2>Meet Our Leadership</h2><p>Our Association is led by an elected Executive Committee, supported by our National Advisors. We believe in transparency, accountability and service to members.</p></div>
       <h3 class="leader-group-title">Executive Committee</h3>
       <div class="leadership-grid">
-        <article class="leader-card"><div class="leader-photo" aria-label="Chairman photo placeholder">RN</div><h3>Robert Nachamba</h3><p>Chairman</p></article>
-        <article class="leader-card"><div class="leader-photo" aria-label="Vice Chairman photo placeholder">RK</div><h3>Richard Kamlanje</h3><p>Vice Chairman</p></article>
-        <article class="leader-card"><div class="leader-photo" aria-label="Secretary General photo placeholder">FM</div><h3>Frank Zizwan Mhango</h3><p>Secretary General</p></article>
-        <article class="leader-card"><div class="leader-photo" aria-label="Vice Secretary photo placeholder">AD</div><h3>Aisha Suleman Daud</h3><p>Vice Secretary</p></article>
-        <article class="leader-card"><div class="leader-photo" aria-label="Treasurer photo placeholder">CD</div><h3>Catherine Dickson</h3><p>Treasurer</p></article>
-        <article class="leader-card"><div class="leader-photo" aria-label="Executive member photo placeholder">JC</div><h3>Joseph Chimpen</h3><p>Executive Member</p></article>
-        <article class="leader-card"><div class="leader-photo" aria-label="Executive member photo placeholder">SS</div><h3>Square Siyad</h3><p>Executive Member</p></article>
-        <article class="leader-card"><div class="leader-photo" aria-label="Executive member photo placeholder">MK</div><h3>Mercy Kaponda</h3><p>Executive Member</p></article>
-        <article class="leader-card"><div class="leader-photo" aria-label="Executive member photo placeholder">YC</div><h3>Yollam Chilenje</h3><p>Executive Member</p></article>
-        <article class="leader-card"><div class="leader-photo" aria-label="Executive member photo placeholder">K</div><h3>Kasim</h3><p>Executive Member</p></article>
-        <article class="leader-card"><div class="leader-photo" aria-label="Executive member photo placeholder">CR</div><h3>Chisomo Rodgers</h3><p>Executive Member</p></article>
-        <article class="leader-card"><div class="leader-photo" aria-label="Executive member photo placeholder">HK</div><h3>Harriet Kanyenda</h3><p>Executive Member</p></article>
-        <article class="leader-card"><div class="leader-photo" aria-label="Executive member photo placeholder">HT</div><h3>Harry Tholo</h3><p>Executive Member</p></article>
-        <article class="leader-card"><div class="leader-photo" aria-label="Executive member photo placeholder">L</div><h3>Lilian</h3><p>Executive Member</p></article>
-        <article class="leader-card"><div class="leader-photo" aria-label="Executive member photo placeholder">YL</div><h3>Yamikani Lodzani</h3><p>Executive Member</p></article>
-        <article class="leader-card"><div class="leader-photo" aria-label="Executive member photo placeholder">A</div><h3>Abu</h3><p>Executive Member</p></article>
-        <article class="leader-card"><div class="leader-photo" aria-label="Executive member photo placeholder">PM</div><h3>Posepose Mlaka</h3><p>Executive Member</p></article>
-        <article class="leader-card"><div class="leader-photo" aria-label="Executive member photo placeholder">GM</div><h3>Gladys Misomali</h3><p>Executive Member</p></article>
-        <article class="leader-card"><div class="leader-photo" aria-label="Executive member photo placeholder">A</div><h3>Asato</h3><p>Executive Member</p></article>
+        <article class="leader-card"><div class="leader-photo"><img src="assets/leadership/profile-01.jpg" alt="Illustrative profile photo placeholder — not the actual chairman"></div><h3>Robert Nachamba</h3><p>Chairman</p></article>
+        <article class="leader-card"><div class="leader-photo"><img src="assets/leadership/profile-02.jpg" alt="Illustrative profile photo placeholder — not the actual vice chairman"></div><h3>Richard Kamlanje</h3><p>Vice Chairman</p></article>
+        <article class="leader-card"><div class="leader-photo"><img src="assets/leadership/profile-03.jpg" alt="Illustrative profile photo placeholder — not the actual secretary general"></div><h3>Frank Zizwan Mhango</h3><p>Secretary General</p></article>
+        <article class="leader-card"><div class="leader-photo"><img src="assets/leadership/profile-04.jpg" alt="Illustrative profile photo placeholder — not the actual vice secretary"></div><h3>Aisha Suleman Daud</h3><p>Vice Secretary</p></article>
+        <article class="leader-card"><div class="leader-photo"><img src="assets/leadership/profile-05.jpg" alt="Illustrative profile photo placeholder — not the actual treasurer"></div><h3>Catherine Dickson</h3><p>Treasurer</p></article>
+        <article class="leader-card"><div class="leader-photo"><img src="assets/leadership/profile-06.jpg" alt="Illustrative profile photo placeholder — not the actual executive member"></div><h3>Joseph Chimpen</h3><p>Executive Member</p></article>
+        <article class="leader-card"><div class="leader-photo"><img src="assets/leadership/profile-07.jpg" alt="Illustrative profile photo placeholder — not the actual executive member"></div><h3>Square Siyad</h3><p>Executive Member</p></article>
+        <article class="leader-card"><div class="leader-photo"><img src="assets/leadership/profile-08.jpg" alt="Illustrative profile photo placeholder — not the actual executive member"></div><h3>Mercy Kaponda</h3><p>Executive Member</p></article>
+        <article class="leader-card"><div class="leader-photo"><img src="assets/leadership/profile-09.jpg" alt="Illustrative profile photo placeholder — not the actual executive member"></div><h3>Yollam Chilenje</h3><p>Executive Member</p></article>
+        <article class="leader-card"><div class="leader-photo"><img src="assets/leadership/profile-10.jpg" alt="Illustrative profile photo placeholder — not the actual executive member"></div><h3>Kasim</h3><p>Executive Member</p></article>
+        <article class="leader-card"><div class="leader-photo"><img src="assets/leadership/profile-11.jpg" alt="Illustrative profile photo placeholder — not the actual executive member"></div><h3>Chisomo Rodgers</h3><p>Executive Member</p></article>
+        <article class="leader-card"><div class="leader-photo"><img src="assets/leadership/profile-12.jpg" alt="Illustrative profile photo placeholder — not the actual executive member"></div><h3>Harriet Kanyenda</h3><p>Executive Member</p></article>
+        <article class="leader-card"><div class="leader-photo"><img src="assets/leadership/profile-13.jpg" alt="Illustrative profile photo placeholder — not the actual executive member"></div><h3>Harry Tholo</h3><p>Executive Member</p></article>
+        <article class="leader-card"><div class="leader-photo"><img src="assets/leadership/profile-14.jpg" alt="Illustrative profile photo placeholder — not the actual executive member"></div><h3>Lilian</h3><p>Executive Member</p></article>
+        <article class="leader-card"><div class="leader-photo"><img src="assets/leadership/profile-15.jpg" alt="Illustrative profile photo placeholder — not the actual executive member"></div><h3>Yamikani Lodzani</h3><p>Executive Member</p></article>
+        <article class="leader-card"><div class="leader-photo"><img src="assets/leadership/profile-16.jpg" alt="Illustrative profile photo placeholder — not the actual executive member"></div><h3>Abu</h3><p>Executive Member</p></article>
+        <article class="leader-card"><div class="leader-photo"><img src="assets/leadership/profile-17.jpg" alt="Illustrative profile photo placeholder — not the actual executive member"></div><h3>Posepose Mlaka</h3><p>Executive Member</p></article>
+        <article class="leader-card"><div class="leader-photo"><img src="assets/leadership/profile-18.jpg" alt="Illustrative profile photo placeholder — not the actual executive member"></div><h3>Gladys Misomali</h3><p>Executive Member</p></article>
+        <article class="leader-card"><div class="leader-photo"><img src="assets/leadership/profile-19.jpg" alt="Illustrative profile photo placeholder — not the actual executive member"></div><h3>Asato</h3><p>Executive Member</p></article>
       </div>
-      <p class="governance-note">Photo spaces are temporary placeholders. Official leadership photographs will be added when supplied and confirmed.</p>
+      <p class="governance-note">All portraits shown are illustrative placeholders, not photographs of the named individuals. Official individual photographs will replace them once supplied and approved.</p>
     </div></section>
 
     <section class="section" id="advocacy"><div class="container advocacy-panel">
@@ -230,14 +282,19 @@
 
     <section class="contact-section" id="contact"><div class="container contact-grid">
       <div><p class="eyebrow eyebrow-light">Contact SSBIEA</p><h2>Let's strengthen Malawi's trading community.</h2>
-        <p>For membership enquiries and applications, contact the Association using the temporary email address below.</p></div>
-      <div class="contact-card"><div><span>EMAIL</span><p><a href="mailto:yollam.chilenje@gmail.com">yollam.chilenje@gmail.com</a></p></div><div><span>PHONE</span><p>Official contact number to be provided</p></div><div><span>LOCATION</span><p>Malawi</p></div></div>
+        <p>Contact details will be updated when the Association provides its official telephone number, email and office address.</p></div>
+      <div class="contact-card"><div><span>EMAIL</span><p>Official email to be provided</p></div><div><span>PHONE</span><p>Official contact number to be provided</p></div><div><span>LOCATION</span><p>Malawi</p></div></div>
     </div></section>
   </main>
   <footer class="site-footer"><div class="container footer-inner">
     <div><strong>SSBIEA</strong><p>Small Scale Business Importers and Exporters Association</p></div>
     <p>© <span id="year"></span> SSBIEA. All rights reserved.</p>
   </div></footer>
+  <dialog class="photo-lightbox" id="photo-lightbox" aria-label="Achievement photograph viewer">
+    <button class="lightbox-close" type="button" aria-label="Close photograph">×</button>
+    <img src="" alt="Enlarged achievement photograph">
+    <p></p>
+  </dialog>
   <script src="script.js"></script>
 </body>
 </html>
