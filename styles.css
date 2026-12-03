@@ -67,3 +67,47 @@
   z-index: 10000;
 }
 .achievement-image { cursor: zoom-in; }
+
+
+/* Achievements gallery layout and responsive cards */
+.achievements-section{background:#f7fafc}
+.achievement-intro{max-width:760px;margin-left:auto;margin-right:auto}
+.achievement-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;align-items:stretch}
+.achievement-card{min-width:0;overflow:hidden;background:#fff;border:1px solid #e2eaf0;border-radius:9px;box-shadow:0 8px 25px #183e5608}
+.achievement-image{display:block;position:relative;width:100%;aspect-ratio:16/9;padding:0;overflow:hidden;border:0;background:#e8f0f5;cursor:zoom-in}
+.achievement-image img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .25s ease}
+.achievement-image:hover img{transform:scale(1.035)}
+.image-hint{position:absolute;right:14px;bottom:14px;padding:7px 12px;border-radius:4px;background:rgba(4,42,68,.88);color:#fff;font-size:11px;font-weight:700}
+.achievement-copy{padding:22px 24px 24px}
+.achievement-tag{display:inline-block;color:#5f8d12;font-size:10px;font-weight:800;letter-spacing:1.35px;text-transform:uppercase}
+.achievement-copy h3{margin:8px 0 9px;color:#163c56;font:700 19px Manrope,sans-serif;line-height:1.35}
+.achievement-copy p{margin:0 0 13px;color:var(--muted);font-size:13px}
+.achievement-copy small{color:#718391;font-size:11px}
+.placeholder-disclaimer{max-width:900px;margin:26px auto 0;padding:14px 17px;border-left:4px solid var(--green);background:#edf5e2;color:#52633a;font-size:12px}
+@media(max-width:680px){.achievement-grid{grid-template-columns:1fr;gap:18px}.achievement-copy{padding:18px}.achievement-copy h3{font-size:17px}}
+
+/* Approved membership information and application form */
+.approved-label{display:inline-block;margin-bottom:12px;padding:7px 12px;border-radius:30px;background:#eaf4d8;color:#456d0b;font-size:10px;font-weight:800;letter-spacing:1px;text-transform:uppercase}
+.membership-fees{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:0 0 26px}
+.fee-card{padding:22px;border:1px solid #e2eaf0;border-radius:8px;background:#fff;text-align:center;box-shadow:0 8px 25px #183e5608}
+.fee-card span,.fee-card small{display:block}
+.fee-card span{color:#607281;font-size:10px;font-weight:800;letter-spacing:1px}
+.fee-card strong{display:block;margin:6px 0;color:var(--blue);font:800 30px Manrope,sans-serif}
+.fee-card small{color:var(--muted);font-size:11px}
+.fee-card-total{border-color:#b8d77b;background:#f7fbea}
+.membership-form-wrap{margin-top:28px;padding:30px;border:1px solid #e2eaf0;border-radius:9px;background:#fff;box-shadow:0 8px 25px #183e5608}
+.form-heading{margin-bottom:22px}
+.form-heading .eyebrow{margin-bottom:7px}
+.form-heading h3{margin:0 0 6px;color:#163c56;font:800 24px Manrope,sans-serif}
+.form-heading p:last-child{margin:0;color:var(--muted);font-size:13px}
+.membership-form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:17px}
+.membership-form label{display:flex;flex-direction:column;gap:6px;color:#29475b;font-size:12px;font-weight:700}
+.membership-form input:not([type=checkbox]),.membership-form select,.membership-form textarea{width:100%;min-width:0;padding:11px 12px;border:1px solid #ccd9e1;border-radius:5px;background:#fff;color:var(--ink);font:400 13px 'DM Sans',sans-serif}
+.membership-form input:focus,.membership-form select:focus,.membership-form textarea:focus{outline:2px solid #9bc8df;border-color:var(--blue)}
+.membership-form .form-wide{grid-column:1/-1}
+.membership-form .form-consent{flex-direction:row;align-items:flex-start;gap:10px;font-weight:500;line-height:1.5}
+.form-consent input{margin-top:3px;flex:0 0 auto}
+.form-privacy{margin:10px 0 0;color:#687b88;font-size:11px}
+.membership-note{color:var(--muted);font-size:12px}
+@media(max-width:680px){.membership-fees{grid-template-columns:1fr;gap:12px}.fee-card{padding:17px}.fee-card strong{font-size:27px}.membership-form-wrap{padding:20px 16px}.membership-form{grid-template-columns:1fr}.membership-form .form-wide{grid-column:auto}}
+
